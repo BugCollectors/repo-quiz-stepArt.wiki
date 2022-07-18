@@ -3,13 +3,13 @@
 2. Добавляем ключ на сайте
 3. Связывам нужный ключ с url:
 
-    a) In ~/.ssh/config, add:
+    3.1) In ~/.ssh/config, add:
 
      Host github.com
      HostName github.com
      IdentityFile ~/.ssh/id_rsa_github
 
-    b) If the config file is new, you might need to do chmod 600 ~/.ssh/config
+    3.2) If the config file is new, you might need to do chmod 600 ~/.ssh/config
 
 4. Добавить ключ в ssh агент - ssh-add -K ~/.ssh/id_ed25519 или ssh-add --apple-use-keychain ~/.ssh/[your-private-key]
 
