@@ -5,9 +5,9 @@
 
     3.1) In ~/.ssh/config, add:
 
-     Host github.com
-     HostName github.com
-     IdentityFile ~/.ssh/id_rsa_github
+     * Host github.com
+     * HostName github.com
+     * IdentityFile ~/.ssh/id_rsa_github
 
     3.2) If the config file is new, you might need to do chmod 600 ~/.ssh/config
 
